@@ -1,0 +1,38 @@
+{
+  "classes": [
+    { "key": "warrior",    "icon": "⚔",  "name": "Warrior" },
+    { "key": "ranger",     "icon": "🏹", "name": "Ranger" },
+    { "key": "mage",       "icon": "🔮", "name": "Mage" },
+    { "key": "assassin",   "icon": "🗡", "name": "Assassin" },
+    { "key": "guardian",   "icon": "🛡", "name": "Guardian" },
+    { "key": "alchemist",  "icon": "⚗",  "name": "Alchemist" },
+    { "key": "loremaster", "icon": "📜", "name": "Loremaster" }
+  ],
+
+  "factions": {
+    "order":     "Order",
+    "chaos":     "Chaos",
+    "neutral":   "Neutral",
+    "threshold": 4
+  },
+
+  "level": {
+    "base": 15000000,
+    "pow":  2
+  },
+
+  "xp_source": "session",
+
+  "scan_months": 1,
+
+
+
+  "stats": {
+    "int_div":   8000,
+    "wis_div":   18,
+    "spd_div":   130,
+    "att_div":   7,
+    "end_div":   5,
+    "title_div": 10
+  }
+}

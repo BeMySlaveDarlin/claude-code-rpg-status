@@ -1,0 +1,10 @@
+# Per-machine runtime state — never committed
+rpg/state/
+rpg/scan-checkpoint.json
+rpg/.init.lock
+rpg/.last_total
+rpg/.last_cache
+
+# Backups
+*.bak
+*.bak.*
